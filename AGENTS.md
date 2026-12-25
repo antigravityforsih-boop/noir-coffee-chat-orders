@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- All client-editable content (brand, contact, hero video, scroll story, menu, stats) lives in `src/config/site.ts`; components read from it and never hard-code copy. Why: the site is a template reskinned per client.
+- Brand colours and fonts are CSS variables in `src/styles.css`; components use the semantic classes mapped from them. Why: one place to reskin the look.
+- Site sections live in `src/components/site/`, one component per section. Why: keeps the page modular.
